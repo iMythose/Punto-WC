@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "111106908187",
+    "project_id": "punto-wc",
+    "storage_bucket": "punto-wc.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:111106908187:android:078d03e0a8a9fec9b498be",
+        "android_client_info": {
+          "package_name": "com.example.puntowc"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "111106908187-jjhq7vkvq2nl60u6g93l06l5ad9es8vg.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.puntowc",
+            "certificate_hash": "2a81303fa818170819922585b856269631ac4cc6"
+          }
+        },
+        {
+          "client_id": "111106908187-7chu2o3cav3umbfgqj70s2f6vudivh6j.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAybAmEpUAZ0ZxXlIN1XR6xinE40-s4414"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "111106908187-7chu2o3cav3umbfgqj70s2f6vudivh6j.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
